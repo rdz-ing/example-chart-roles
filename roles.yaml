@@ -1,0 +1,33 @@
+data scientist:
+  development: 5
+  model development: 3
+  translation: 3
+  performance management: 2
+  hiring: 1
+  stakeholder: 3
+  deployment: 3
+  architecture: 2
+engineer:
+  development: 5
+  translation: 3
+  performance management: 1
+  hiring: 1
+  stakeholder: 3
+  deployment: 5
+  architecture: 4
+it integrator:
+  development: 2
+  translation: 5
+  performance management: 1
+  hiring: 1
+  stakeholder: 4
+  deployment: 3
+  architecture: 5
+chapter lead:
+  development: 2
+  translation: 4
+  performance management: 5
+  hiring: 5
+  stakeholder: 4
+  deployment: 2
+  architecture: 3
